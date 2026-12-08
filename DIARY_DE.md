@@ -1,0 +1,74 @@
+# Entwicklertagebuch: Track Cycling Manager (TCM)
+
+[Zurück zur Übersicht (README)](README.md) | [English Version (DIARY_EN.md)](DIARY_EN.md)
+
+Dieses Tagebuch zeichnet die wichtigsten Entwicklungsstufen des **Track Cycling Manager (TCM)** nach – von den ersten Entwürfen im Januar 2026 bis zur heutigen Plattform. Reine Fehlerbehebungen und technische Interna sind bewusst weggelassen; im Fokus stehen die großen Funktionssprünge und Praxiserfahrungen.
+
+---
+
+## Generation 1: Von der ersten Idee zur produktiven Plattform (`DM Bahn` / *Spurtlinie*)
+
+### Januar 2026 — Projektstart & erster Prototyp (noch ohne Git)
+- **Der Anfang:** Entwicklung des ersten Prototyps für eine digitale Melde- und Startlistenverwaltung im Bahnradsport – damals noch ganz ohne Versionsverwaltung.
+- **Ziel:** Papierlisten und manuelle Tabellen im Meldebüro durch einen klaren, verlässlichen digitalen Ablauf ersetzen.
+
+### 20. Mai 2026 — Neustart mit Git & modernem Fundament
+- **Saubere Basis:** Umstieg auf Git zur nachvollziehbaren Versionsverwaltung aller Änderungen.
+- **Neues Design (*Daylight Precision*):** Klare, kontraststarke Oberfläche für lange Wettkampftage sowie ein vereinheitlichter CSV-Import für Meldelisten.
+
+### 31. Mai – 16. Juni 2026 — Benutzerverwaltung, Audit-Protokoll & Datenschutz
+- **Rollen & Komfort:** Einführung einer erweiterten Benutzerverwaltung mit klarer Rollen-Weiterleitung, Passwort-Zurücksetzen per E-Mail, einem Admin-Cockpit und einer vollständig mobilfähigen Ansicht mit Hell-/Dunkelmodus.
+- **Nachvollziehbarkeit (Audit Trail):** Jede wichtige Änderung an Meldungen und Events wird protokolliert – inklusive druckfertigem PDF-Export.
+- **Datenschutz & Team-Unterstützung:** Eigene DSGVO-Datenschutzseite, ein geschützter Download-Bereich sowie erste Schritt-für-Schritt-Anleitungen für Bundestrainer und Meldebüro.
+
+### 22. – 26. Juli 2026 — 🏁 Realtest #1: Deutsche Meisterschaft Bahn (Büttgen, NRW)
+- **Erster Härtetest im Live-Betrieb:** Fünf Tage voller Einsatz bei den Deutschen Meisterschaften auf der Bahn in Büttgen.
+- **Ergebnis:** Das System lief komplett fehlerfrei. Der Praxiseinsatz lieferte viel positives Feedback und wertvolle, konstruktive Ideen aus dem echten Wettkampf-Alltag.
+
+### 28. – 29. August 2026 — 🏁 Realtest #2: Internationales Meeting für Sprint & Omnium (Dudenhofen, RLP)
+- **Zweiter großer Realtest:** Einsatz auf internationaler Bühne beim Meeting in Dudenhofen.
+- **Ergebnis:** Erneut ein reibungsloser, fehlerfreier Ablauf – verbunden mit weiterem Praxis-Feedback für den nächsten großen Entwicklungssprung.
+
+### 8. September 2026 — Praxis-Feedback umgesetzt
+- **Neue Wettkampfformen:** Unterstützung für Vorläufe/Heats (z. B. im Keirin) und erweiterte Sportlersuche nach Landesverband.
+- **Bessere Kommunikation & Fristen:** Einführung von Smartphone-Push-Benachrichtigungen, Kalender-Abo für Meldefristen, einem Ankündigungs-System (MOTD) und einem intelligenten Fristen-Schutz.
+- **Überarbeitete Nutzerverwaltung:** Neues Profil-Modal mit Multi-Rollen-Auswahl und Kontostatus.
+
+### 30. September – 1. Oktober 2026 — Sprung zur Multi-Veranstaltungs-Plattform & UCI-Radar
+- **Mehrere Veranstaltungen parallel:** Einführung eines Foyer-Startbildschirms und eines schnellen Veranstaltungswechslers – die Anwendung wächst von einem Einzel-Event-Tool zu einer Plattform für ganze Saisons.
+- **Zentrale Sportler-Stammdaten:** Einheitlicher Sportlerkatalog mit automatischem jährlichen Klassenwechsel (inklusive U23-Unterstützung) und Altersklassen-Prüfung.
+- **UCI-Weltranglisten-Integration (UCI-Radar):** Direkte Einbindung der offiziellen UCI-Weltranglisten inklusive automatischer Setzung der Startlisten nach Bahnradsport-Regeln.
+
+### 5. – 19. Oktober 2026 — Design-Modernisierung, Meeting-Cockpit & Markenauftritt
+- **Visuelles Facelift:** Einheitliches, modernes Design über alle Bereiche hinweg (Admin-Dashboard, Meldebüro, öffentliche Ansicht, Audit-Log und Foyer).
+- **Meeting-Cockpit:** Fokussierte Startübersicht mit offenen Aufgaben pro Veranstaltung sowie automatischer Archivierung vergangener Meetings.
+- **Markenauftritt:** Einführung des offiziellen Logos und Erscheinungsbildes (*Bahnsprinter Edition*).
+
+### 14. – 24. November 2026 — Swiss-Timing-Export, Betreuer-Verwaltung & Release v1.0.0
+- **Swiss Timing:** Eigener Export-Bereich zur direkten Übergabe sauberer Startlisten an die Zeitnahme.
+- **Betreuer- & Delegator-Verwaltung:** Flexiblere Zuordnung von Betreuern und Teams direkt über das Foyer.
+- **Abschluss von Generation 1:** Umfassende Sicherheits-Härtung und offizielles **Release v1.0.0** am 24. November 2026.
+
+---
+
+## Generation 2: Track Cycling Manager — TCM (ab Ende November 2026)
+
+Auf Basis aller Erfahrungen aus Büttgen, Dudenhofen und Generation 1 entsteht ab Ende November 2026 der **Track Cycling Manager (TCM)** als rundum erneuerte zweite Generation – modular, durchgängig vom Schalter bis zur Startlinie.
+
+### 28. November 2026 — Neues Fundament, Onboarding & Wettbewerbs-Logik
+- **Meilenstein 1:** Frisches Fundament für Veranstaltungs- und Starterverwaltung.
+- **Onboarding (Schalter):** Schnelle Anmeldung und Freischaltung inklusive QR-Scanner und Landesverbands-Auswahl.
+- **Wettbewerbe & Meldungen:** Unterstützung für Wettbewerbe mit Mehrfachklassen, flexiblen Wertungsmodi, Datumsschutz sowie sauberer Einzel- und Team-Meldelogik inklusive Finalisierung und Abmeldung.
+
+### 29. November 2026 — UCI-Abgleich, 3-Stufen-Setzung & Live-Countdown
+- **Intelligente Startaufstellung:** Direkter UCI-Abgleich und eine 3-stufige Setzung per Drag & Drop.
+- **Klare Rollen & Fristen:** Saubere Trennung der Aufgabenbereiche und ein Live-Countdown für laufende Meldefristen.
+
+### 30. November 2026 — Kompletter Bahnwettkampf-Ablauf (Checkpoints)
+Innerhalb eines großen Entwicklungsspurts wächst der TCM zu einer durchgängigen Komplettlösung für den gesamten Renntag:
+- **Startaufstellung & Spezialdisziplinen:** Durchgängige Unterstützung für Teams, Madison und Nachmeldungen.
+- **Stammdaten & UCI-Radar:** Zentrale Stammdaten-Verwaltung und integriertes UCI-Radar in der neuen Architektur.
+- **Export-Suite:** Einheitliche Exporte für Meldelisten, Startlisten und Swiss Timing inklusive Druckansicht.
+- **Fristen & Benachrichtigungen:** Aktive Fristen-Warnungen, Browser-Benachrichtigungen und Kalender-Abo (`.ics`).
+- **Radkontrolle (Parc Fermé):** Eigener Bereich für die technische Kontrolle mit Team-Karten, Ersatzfahrer-Regel und aktuellem Startlisten-Status.
+- **Startkontrolle (Startlinie):** Direkte Unterstützung an der Startlinie mit 2-Stufen-Fehlstart-Logik, digitaler Auslosung und aktuellem Rad-Status.

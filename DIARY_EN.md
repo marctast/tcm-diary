@@ -1,0 +1,74 @@
+# Developer Diary: Track Cycling Manager (TCM)
+
+[Back to Overview (README)](README.md) | [Deutsche Version (DIARY_DE.md)](DIARY_DE.md)
+
+This diary chronicles the key development milestones of **Track Cycling Manager (TCM)**—from the first drafts in January 2026 to the current platform. Pure bugfix entries and technical internals are intentionally omitted so the timeline stays focused on major feature leaps and real-world lessons.
+
+---
+
+## Generation 1: From First Idea to Production Platform (`DM Bahn` / *Spurtlinie*)
+
+### January 2026 — Project Kickoff & First Prototype (Pre-Git)
+- **The Beginning:** Built the initial prototype for digital registration and start-list management in track cycling—at that time still without version control.
+- **Goal:** Replace paper lists and manual spreadsheets in the race office with a clear, reliable digital workflow.
+
+### May 20, 2026 — Fresh Start with Git & Modern Foundation
+- **Clean Baseline:** Adopted Git to track every change cleanly across the project.
+- **New UI (*Daylight Precision*):** Introduced a crisp, high-contrast interface designed for long race days, paired with a unified CSV import for entry lists.
+
+### May 31 – June 16, 2026 — User Roles, Audit Trail & Data Privacy
+- **Roles & Usability:** Added comprehensive user management with role-based routing, email password resets, an admin dashboard, and a mobile-friendly layout with Light/Dark mode.
+- **Full Traceability (Audit Trail):** Logged every key change to entries and events, including a print-ready PDF export.
+- **Privacy & Team Support:** Added a dedicated GDPR privacy page, a protected downloads area, and the first step-by-step guides for national coaches and race-office staff.
+
+### July 22 – 26, 2026 — 🏁 Real Test #1: German Track Cycling Championships (Büttgen, NRW)
+- **First Live Championship Test:** Five full days of live operation at the German National Track Championships in Büttgen.
+- **Outcome:** The system ran completely error-free and generated lots of positive, constructive feedback from real-world race operations.
+
+### August 28 – 29, 2026 — 🏁 Real Test #2: International Sprint & Omnium Meeting (Dudenhofen, RLP)
+- **Second Major Real Test:** Deployed on an international stage at the Dudenhofen Sprint & Omnium Meeting.
+- **Outcome:** Once again completely smooth and error-free, bringing back valuable ideas for the next wave of improvements.
+
+### September 8, 2026 — Turning Field Feedback into Features
+- **New Race Formats:** Added support for heats/qualifiers (e.g., Keirin) and state-association filtering in athlete search.
+- **Better Communication & Deadlines:** Introduced smartphone push notifications, calendar sync feeds for deadlines, a Message-of-the-Day (MOTD) announcement system, and smart deadline protection.
+- **Upgraded User Management:** Redesigned user profile modal with multi-role support and account status controls.
+
+### September 30 – October 1, 2026 — Multi-Event Platform & UCI World Rankings
+- **Multiple Meetings Side by Side:** Introduced a foyer entry screen and quick meeting switcher, evolving the tool from a single-event app into a multi-event platform.
+- **Central Athlete Master Data:** Unified athlete catalog with automatic annual class promotion (including U23) and age-category validation.
+- **UCI World Ranking Integration (UCI Radar):** Direct integration of official UCI world rankings with automated track-cycling seeding rules.
+
+### October 5 – 19, 2026 — UI Modernization, Meeting Cockpit & Brand Identity
+- **Visual Facelift:** Unified, modern design across all views (admin dashboard, race office, public view, audit log, and foyer).
+- **Meeting Cockpit:** Event-focused overview with action items per meeting and automatic archiving of past competitions.
+- **Brand Identity:** Introduced the official logo suite and visual identity (*Bahnsprinter Edition*).
+
+### November 14 – 24, 2026 — Swiss Timing Export, Delegator Management & Release v1.0.0
+- **Swiss Timing:** Dedicated export view for handing clean start lists directly to the timing team.
+- **Coach & Delegator Management:** Flexible assignment of coaches and teams directly from the foyer.
+- **End of Generation 1:** Broad security hardening and official **v1.0.0 release** on November 24, 2026.
+
+---
+
+## Generation 2: Track Cycling Manager — TCM (from late November 2026)
+
+Building on everything learned in Büttgen, Dudenhofen, and Generation 1, **Track Cycling Manager (TCM)** launched in late November 2026 as a completely rebuilt second generation—covering the full race-day workflow from check-in desk to starting line.
+
+### November 28, 2026 — New Foundation, Onboarding & Competition Logic
+- **Milestone 1:** Fresh foundation for meeting and starter management.
+- **Onboarding Desk:** Fast check-in and registration with QR code scanning and state-association selection.
+- **Competitions & Entries:** Support for multi-class competitions, flexible scoring modes, date protection, and clean individual & team entry workflows including finalization and withdrawals.
+
+### November 29, 2026 — UCI Sync, 3-Tier Seeding & Live Countdown
+- **Smart Seeding:** Direct UCI ranking sync and 3-tier drag-and-drop seeding.
+- **Clear Roles & Deadlines:** Clean separation of responsibilities and a live countdown for active entry deadlines.
+
+### November 30, 2026 — End-to-End Track Workflow (Checkpoints)
+In a major feature sprint, TCM grew into an end-to-end race-day platform:
+- **Start Lineup & Special Disciplines:** Full support for teams, Madison pairs, and late entries.
+- **Master Data & UCI Radar:** Central master-data hub and integrated UCI Radar in the new architecture.
+- **Export Suite:** Unified exports for entry lists, start lists, and Swiss Timing, including print views.
+- **Deadlines & Alerts:** Proactive deadline warnings, browser notifications, and `.ics` calendar subscriptions.
+- **Bike Check (Parc Fermé):** Dedicated technical inspection view with team cards, substitute-rider rules, and live start-list status.
+- **Start Control (Start Line):** Direct start-line support with 2-stage false-start handling, digital lane draws, and bike-check status.
