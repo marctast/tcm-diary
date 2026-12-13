@@ -72,3 +72,8 @@ In a major feature sprint, TCM grew into an end-to-end race-day platform:
 - **Deadlines & Alerts:** Proactive deadline warnings, browser notifications, and `.ics` calendar subscriptions.
 - **Bike Check (Parc Fermé):** Dedicated technical inspection view with team cards, substitute-rider rules, and live start-list status.
 - **Start Control (Start Line):** Direct start-line support with 2-stage false-start handling, digital lane draws, and bike-check status.
+
+### December 8, 2026 — Live Announcements, Jury & Penalties, Results & Qualification
+- **Announcements (MOTD):** Live pop-up messages for all participants with central management and read confirmations.
+- **Jury & Penalties:** Dedicated commissaires area featuring a 37-item penalty catalog, UCI ID linking, inheritance logic, and quick heat search.
+- **Results & Qualification:** Full results and qualification management with a chronological round tree, proper IRM ordering, and heat-scoped bike & start control.

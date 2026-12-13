@@ -72,3 +72,8 @@ Innerhalb eines großen Entwicklungsspurts wächst der TCM zu einer durchgängig
 - **Fristen & Benachrichtigungen:** Aktive Fristen-Warnungen, Browser-Benachrichtigungen und Kalender-Abo (`.ics`).
 - **Radkontrolle (Parc Fermé):** Eigener Bereich für die technische Kontrolle mit Team-Karten, Ersatzfahrer-Regel und aktuellem Startlisten-Status.
 - **Startkontrolle (Startlinie):** Direkte Unterstützung an der Startlinie mit 2-Stufen-Fehlstart-Logik, digitaler Auslosung und aktuellem Rad-Status.
+
+### 8. Dezember 2026 — Live-Mitteilungen, Jury & Strafen, Ergebnisse & Qualifikation
+- **Mitteilungen (MOTD):** Live-Pop-up-Nachrichten für alle Beteiligten mit zentraler Verwaltung und Lesebestätigung.
+- **Jury & Strafen:** Eigener Bereich für das Kampfgericht mit 37-Punkte-Strafenkatalog, UCI-ID-Zuordnung, Vererbungs-Logik und schneller Lauf-Suche.
+- **Ergebnisse & Qualifikation:** Vollständige Ergebnis- und Qualifikations-Verwaltung mit chronologischer Runden-Übersicht, korrekter IRM-Reihenfolge sowie laufbezogener Rad- und Startkontrolle.

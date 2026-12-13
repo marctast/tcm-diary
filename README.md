@@ -29,6 +29,7 @@ flowchart TD
     M6 --> G2["Generation 2: Track Cycling Manager – TCM (from late Nov 2026)"]
     G2 --> M7["28–29 Nov 2026: Clean Rebuild – QR Onboarding, Multi-Class & 3-Tier UCI Seeding"]
     M7 --> M8["30 Nov 2026: End-to-End Track Flow – Exports, Parc Fermé Bike Check & Start Line"]
+    M8 --> M9["8 Dec 2026: Live Announcements (MOTD), Jury & Penalties, Results & Qualification"]
 ```
 
 ---
@@ -58,4 +59,5 @@ flowchart TD
     M6 --> G2["Generation 2: Track Cycling Manager – TCM (ab Ende Nov 2026)"]
     G2 --> M7["28.–29. Nov 2026: Neubau – QR-Onboarding, Mehrfachklassen & 3-Stufen-UCI-Setzung"]
     M7 --> M8["30. Nov 2026: Kompletter Bahnablauf – Exporte, Radkontrolle (Parc Fermé) & Startlinie"]
+    M8 --> M9["8. Dez 2026: Live-Mitteilungen (MOTD), Jury & Strafen, Ergebnisse & Qualifikation"]
 ```
