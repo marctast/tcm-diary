@@ -16,10 +16,32 @@ Dieses Tagebuch zeichnet die wichtigsten Entwicklungsstufen des **Track Cycling 
 - **Saubere Basis:** Umstieg auf Git zur nachvollziehbaren Versionsverwaltung aller Änderungen.
 - **Neues Design (*Daylight Precision*):** Klare, kontraststarke Oberfläche für lange Wettkampftage sowie ein vereinheitlichter CSV-Import für Meldelisten.
 
+![CSV-Import Startansicht](Screenshots/gen1/import-start.png)
+
+<details>
+<summary>📸 Weitere Screenshots anzeigen (1)</summary>
+
+![CSV-Import Vorschau mit Datensatzprüfung](Screenshots/gen1/import-vorschau.png)
+
+</details>
+
 ### 31. Mai – 16. Juni 2026 — Benutzerverwaltung, Audit-Protokoll & Datenschutz
 - **Rollen & Komfort:** Einführung einer erweiterten Benutzerverwaltung mit klarer Rollen-Weiterleitung, Passwort-Zurücksetzen per E-Mail, einem Admin-Cockpit und einer vollständig mobilfähigen Ansicht mit Hell-/Dunkelmodus.
 - **Nachvollziehbarkeit (Audit Trail):** Jede wichtige Änderung an Meldungen und Events wird protokolliert – inklusive druckfertigem PDF-Export.
 - **Datenschutz & Team-Unterstützung:** Eigene DSGVO-Datenschutzseite, ein geschützter Download-Bereich sowie erste Schritt-für-Schritt-Anleitungen für Bundestrainer und Meldebüro.
+
+![Audit-Protokoll mit Filterfunktionen und PDF-Export](Screenshots/gen1/audit.png)
+
+<details>
+<summary>📸 Weitere Screenshots anzeigen (3)</summary>
+
+![Benutzerübersicht mit Rollen und Status](Screenshots/gen1/benutzer-uebersicht.png)
+
+![Benutzerdetails – Stammdaten und Rolle](Screenshots/gen1/benutzer-detail-1.png)
+
+![Benutzerdetails – Berechtigungen für Landesverbände, Vereine und Einzelsportler](Screenshots/gen1/benutzer-detail-2.png)
+
+</details>
 
 ### 22. – 26. Juli 2026 — 🏁 Realtest #1: Deutsche Meisterschaft Bahn (Büttgen, NRW)
 - **Erster Härtetest im Live-Betrieb:** Fünf Tage voller Einsatz bei den Deutschen Meisterschaften auf der Bahn in Büttgen.
@@ -39,6 +61,19 @@ Dieses Tagebuch zeichnet die wichtigsten Entwicklungsstufen des **Track Cycling 
 - **Zentrale Sportler-Stammdaten:** Einheitlicher Sportlerkatalog mit automatischem jährlichen Klassenwechsel (inklusive U23-Unterstützung) und Altersklassen-Prüfung.
 - **UCI-Weltranglisten-Integration (UCI-Radar):** Direkte Einbindung der offiziellen UCI-Weltranglisten inklusive automatischer Setzung der Startlisten nach Bahnradsport-Regeln.
 
+![Foyer-Startbildschirm zur Veranstaltungsauswahl](Screenshots/gen1/foyer.png)
+
+<details>
+<summary>📸 Weitere Screenshots anzeigen (3)</summary>
+
+![Multi-Veranstaltungs-Übersicht im Admin-Bereich](Screenshots/gen1/multi-plattform.png)
+
+![Startliste setzen mit UCI-Weltranglisten-Integration](Screenshots/gen1/starter-setzen.png)
+
+![UCI-Weltranglisten-Radar](Screenshots/gen1/uci-radar.png)
+
+</details>
+
 ### 5. – 19. Oktober 2026 — Design-Modernisierung, Meeting-Cockpit & Markenauftritt
 - **Visuelles Facelift:** Einheitliches, modernes Design über alle Bereiche hinweg (Admin-Dashboard, Meldebüro, öffentliche Ansicht, Audit-Log und Foyer).
 - **Meeting-Cockpit:** Fokussierte Startübersicht mit offenen Aufgaben pro Veranstaltung sowie automatischer Archivierung vergangener Meetings.
@@ -48,6 +83,8 @@ Dieses Tagebuch zeichnet die wichtigsten Entwicklungsstufen des **Track Cycling 
 - **Swiss Timing:** Eigener Export-Bereich zur direkten Übergabe sauberer Startlisten an die Zeitnahme.
 - **Betreuer- & Delegator-Verwaltung:** Flexiblere Zuordnung von Betreuern und Teams direkt über das Foyer.
 - **Abschluss von Generation 1:** Umfassende Sicherheits-Härtung und offizielles **Release v1.0.0** am 24. November 2026.
+
+![Swiss-Timing-Export mit Race-Code-Konfiguration](Screenshots/gen1/swiss-timing-export.png)
 
 ---
 
@@ -60,9 +97,20 @@ Auf Basis aller Erfahrungen aus Büttgen, Dudenhofen und Generation 1 entsteht a
 - **Onboarding (Schalter):** Schnelle Anmeldung und Freischaltung inklusive QR-Scanner und Landesverbands-Auswahl.
 - **Wettbewerbe & Meldungen:** Unterstützung für Wettbewerbe mit Mehrfachklassen, flexiblen Wertungsmodi, Datumsschutz sowie sauberer Einzel- und Team-Meldelogik inklusive Finalisierung und Abmeldung.
 
+![Onboarding-Schalter mit QR-Scanner und Landesverbands-Auswahl](Screenshots/gen2/onboarding.png)
+
+<details>
+<summary>📸 Weitere Screenshots anzeigen (1)</summary>
+
+![Wettbewerb anlegen und bearbeiten mit Mehrfachklassen und Wertungsmodus](Screenshots/gen2/anlage-wettbewerb.png)
+
+</details>
+
 ### 29. November 2026 — UCI-Abgleich, 3-Stufen-Setzung & Live-Countdown
 - **Intelligente Startaufstellung:** Direkter UCI-Abgleich und eine 3-stufige Setzung per Drag & Drop.
 - **Klare Rollen & Fristen:** Saubere Trennung der Aufgabenbereiche und ein Live-Countdown für laufende Meldefristen.
+
+![Startliste setzen mit UCI-Abgleich und Jury-Hinweisen](Screenshots/gen2/startliste-setzen.png)
 
 ### 30. November 2026 — Kompletter Bahnwettkampf-Ablauf (Checkpoints)
 Innerhalb eines großen Entwicklungsspurts wächst der TCM zu einer durchgängigen Komplettlösung für den gesamten Renntag:
@@ -73,7 +121,33 @@ Innerhalb eines großen Entwicklungsspurts wächst der TCM zu einer durchgängig
 - **Radkontrolle (Parc Fermé):** Eigener Bereich für die technische Kontrolle mit Team-Karten, Ersatzfahrer-Regel und aktuellem Startlisten-Status.
 - **Startkontrolle (Startlinie):** Direkte Unterstützung an der Startlinie mit 2-Stufen-Fehlstart-Logik, digitaler Auslosung und aktuellem Rad-Status.
 
+![Radkontrolle (Parc Fermé) vor dem Wettbewerb](Screenshots/gen2/radkontrolle.png)
+
+<details>
+<summary>📸 Weitere Screenshots anzeigen (3)</summary>
+
+![Startkontrolle direkt an der Startlinie](Screenshots/gen2/startkontrolle.png)
+
+![Digitale Startplatz-Auslosung für Sprint & Keirin (Start)](Screenshots/gen2/auslosung-startplatz-1.png)
+
+![Digitale Startplatz-Auslosung mit zugewiesenen Plätzen](Screenshots/gen2/auslosung-startplatz-2.png)
+
+</details>
+
 ### 8. Dezember 2026 — Live-Mitteilungen, Jury & Strafen, Ergebnisse & Qualifikation
 - **Mitteilungen (MOTD):** Live-Pop-up-Nachrichten für alle Beteiligten mit zentraler Verwaltung und Lesebestätigung.
 - **Jury & Strafen:** Eigener Bereich für das Kampfgericht mit 37-Punkte-Strafenkatalog, UCI-ID-Zuordnung, Vererbungs-Logik und schneller Lauf-Suche.
 - **Ergebnisse & Qualifikation:** Vollständige Ergebnis- und Qualifikations-Verwaltung mit chronologischer Runden-Übersicht, korrekter IRM-Reihenfolge sowie laufbezogener Rad- und Startkontrolle.
+
+![Ergebnisse und Qualifikation mit chronologischem Runden-Verlauf](Screenshots/gen2/ergebnis.png)
+
+<details>
+<summary>📸 Weitere Screenshots anzeigen (3)</summary>
+
+![Mitteilungen (MOTD) zentral verwalten](Screenshots/gen2/motd.png)
+
+![Jury-Entscheidung und Strafe erfassen](Screenshots/gen2/strafen-erfassen.png)
+
+![Übersicht der erfassten Strafen](Screenshots/gen2/strafen-uebersicht.png)
+
+</details>

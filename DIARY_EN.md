@@ -16,10 +16,32 @@ This diary chronicles the key development milestones of **Track Cycling Manager 
 - **Clean Baseline:** Adopted Git to track every change cleanly across the project.
 - **New UI (*Daylight Precision*):** Introduced a crisp, high-contrast interface designed for long race days, paired with a unified CSV import for entry lists.
 
+![CSV Import Start View](Screenshots/gen1/import-start.png)
+
+<details>
+<summary>📸 Show more screenshots (1)</summary>
+
+![CSV Import Preview with Record Validation](Screenshots/gen1/import-vorschau.png)
+
+</details>
+
 ### May 31 – June 16, 2026 — User Roles, Audit Trail & Data Privacy
 - **Roles & Usability:** Added comprehensive user management with role-based routing, email password resets, an admin dashboard, and a mobile-friendly layout with Light/Dark mode.
 - **Full Traceability (Audit Trail):** Logged every key change to entries and events, including a print-ready PDF export.
 - **Privacy & Team Support:** Added a dedicated GDPR privacy page, a protected downloads area, and the first step-by-step guides for national coaches and race-office staff.
+
+![Audit Trail with Filters and PDF Export](Screenshots/gen1/audit.png)
+
+<details>
+<summary>📸 Show more screenshots (3)</summary>
+
+![User Overview with Roles and Status](Screenshots/gen1/benutzer-uebersicht.png)
+
+![User Details – Master Data and Role](Screenshots/gen1/benutzer-detail-1.png)
+
+![User Details – Permissions for State Associations, Clubs, and Individual Riders](Screenshots/gen1/benutzer-detail-2.png)
+
+</details>
 
 ### July 22 – 26, 2026 — 🏁 Real Test #1: German Track Cycling Championships (Büttgen, NRW)
 - **First Live Championship Test:** Five full days of live operation at the German National Track Championships in Büttgen.
@@ -39,6 +61,19 @@ This diary chronicles the key development milestones of **Track Cycling Manager 
 - **Central Athlete Master Data:** Unified athlete catalog with automatic annual class promotion (including U23) and age-category validation.
 - **UCI World Ranking Integration (UCI Radar):** Direct integration of official UCI world rankings with automated track-cycling seeding rules.
 
+![Foyer Entry Screen for Event Selection](Screenshots/gen1/foyer.png)
+
+<details>
+<summary>📸 Show more screenshots (3)</summary>
+
+![Multi-Event Overview in the Admin Area](Screenshots/gen1/multi-plattform.png)
+
+![Start List Seeding with UCI World Ranking Integration](Screenshots/gen1/starter-setzen.png)
+
+![UCI World Ranking Radar](Screenshots/gen1/uci-radar.png)
+
+</details>
+
 ### October 5 – 19, 2026 — UI Modernization, Meeting Cockpit & Brand Identity
 - **Visual Facelift:** Unified, modern design across all views (admin dashboard, race office, public view, audit log, and foyer).
 - **Meeting Cockpit:** Event-focused overview with action items per meeting and automatic archiving of past competitions.
@@ -48,6 +83,8 @@ This diary chronicles the key development milestones of **Track Cycling Manager 
 - **Swiss Timing:** Dedicated export view for handing clean start lists directly to the timing team.
 - **Coach & Delegator Management:** Flexible assignment of coaches and teams directly from the foyer.
 - **End of Generation 1:** Broad security hardening and official **v1.0.0 release** on November 24, 2026.
+
+![Swiss Timing Export with Race Code Configuration](Screenshots/gen1/swiss-timing-export.png)
 
 ---
 
@@ -60,9 +97,20 @@ Building on everything learned in Büttgen, Dudenhofen, and Generation 1, **Trac
 - **Onboarding Desk:** Fast check-in and registration with QR code scanning and state-association selection.
 - **Competitions & Entries:** Support for multi-class competitions, flexible scoring modes, date protection, and clean individual & team entry workflows including finalization and withdrawals.
 
+![Onboarding Desk with QR Scanner and State-Association Filter](Screenshots/gen2/onboarding.png)
+
+<details>
+<summary>📸 Show more screenshots (1)</summary>
+
+![Creating and Editing Multi-Class Competitions with Scoring Modes](Screenshots/gen2/anlage-wettbewerb.png)
+
+</details>
+
 ### November 29, 2026 — UCI Sync, 3-Tier Seeding & Live Countdown
 - **Smart Seeding:** Direct UCI ranking sync and 3-tier drag-and-drop seeding.
 - **Clear Roles & Deadlines:** Clean separation of responsibilities and a live countdown for active entry deadlines.
+
+![Start List Seeding with UCI Sync and Commissaire Notes](Screenshots/gen2/startliste-setzen.png)
 
 ### November 30, 2026 — End-to-End Track Workflow (Checkpoints)
 In a major feature sprint, TCM grew into an end-to-end race-day platform:
@@ -73,7 +121,33 @@ In a major feature sprint, TCM grew into an end-to-end race-day platform:
 - **Bike Check (Parc Fermé):** Dedicated technical inspection view with team cards, substitute-rider rules, and live start-list status.
 - **Start Control (Start Line):** Direct start-line support with 2-stage false-start handling, digital lane draws, and bike-check status.
 
+![Bike Check (Parc Fermé) Ahead of the Competition](Screenshots/gen2/radkontrolle.png)
+
+<details>
+<summary>📸 Show more screenshots (3)</summary>
+
+![Start Control Directly at the Starting Line](Screenshots/gen2/startkontrolle.png)
+
+![Digital Lane Draw for Sprint & Keirin (Start)](Screenshots/gen2/auslosung-startplatz-1.png)
+
+![Digital Lane Draw Showing Assigned Positions](Screenshots/gen2/auslosung-startplatz-2.png)
+
+</details>
+
 ### December 8, 2026 — Live Announcements, Jury & Penalties, Results & Qualification
 - **Announcements (MOTD):** Live pop-up messages for all participants with central management and read confirmations.
 - **Jury & Penalties:** Dedicated commissaires area featuring a 37-item penalty catalog, UCI ID linking, inheritance logic, and quick heat search.
 - **Results & Qualification:** Full results and qualification management with a chronological round tree, proper IRM ordering, and heat-scoped bike & start control.
+
+![Results and Qualification with Chronological Round Progression](Screenshots/gen2/ergebnis.png)
+
+<details>
+<summary>📸 Show more screenshots (3)</summary>
+
+![Central Management for Announcements (MOTD)](Screenshots/gen2/motd.png)
+
+![Recording Jury Decisions and Penalties](Screenshots/gen2/strafen-erfassen.png)
+
+![Overview of Recorded Penalties](Screenshots/gen2/strafen-uebersicht.png)
+
+</details>
