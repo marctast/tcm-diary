@@ -13,24 +13,23 @@ This repository documents the evolution of the platform from its first prototype
 - 📖 **[Read the Full English Developer Diary (DIARY_EN.md)](DIARY_EN.md)**
 - 📖 **[Zum vollständigen deutschen Entwicklertagebuch (DIARY_DE.md)](DIARY_DE.md)**
 
-### Visual Timeline
+### Timeline Overview
 
-```mermaid
-flowchart TD
-    G1["Generation 1: DM Bahn / Spurtlinie (Jan – Nov 2026)"]
-    G1 --> M1["Jan 2026: Project Kickoff & First Prototype (pre-Git)"]
-    M1 --> M2["May 2026: Switch to Git, Clean Foundation & New UI"]
-    M2 --> M3["Jun 2026: Roles, Audit Trail, PDF Print & Privacy"]
-    M3 --> T1["22–26 Jul 2026: Real Test #1 – German Track Championships, Büttgen (error-free)"]
-    T1 --> T2["28–29 Aug 2026: Real Test #2 – Int. Sprint & Omnium Meeting, Dudenhofen (error-free)"]
-    T2 --> M4["Sep 2026: Field Feedback – Push Alerts, Calendar Sync, Heats & Deadlines"]
-    M4 --> M5["Sep–Oct 2026: Multi-Event Platform, Master Data, UCI Radar & Brand Identity"]
-    M5 --> M6["Nov 2026: Swiss Timing Export, Security Hardening & Release v1.0.0"]
-    M6 --> G2["Generation 2: Track Cycling Manager – TCM (from late Nov 2026)"]
-    G2 --> M7["28–29 Nov 2026: Clean Rebuild – QR Onboarding, Multi-Class & 3-Tier UCI Seeding"]
-    M7 --> M8["30 Nov 2026: End-to-End Track Flow – Exports, Parc Fermé Bike Check & Start Line"]
-    M8 --> M9["8 Dec 2026: Live Announcements (MOTD), Jury & Penalties, Results & Qualification"]
-```
+| Period | Phase | Milestone |
+| :--- | :--- | :--- |
+| **Jan 2026** | Generation 1 | Project kickoff & first prototype (pre-Git) |
+| **20 May 2026** | Generation 1 | Switch to Git, clean foundation & new UI (*Daylight Precision*) |
+| **31 May – 16 Jun 2026** | Generation 1 | User roles, Audit Trail with PDF print & GDPR privacy |
+| **22–26 Jul 2026** | 🏁 Real Test #1 | German Track Championships in Büttgen, NRW (error-free) |
+| **28–29 Aug 2026** | 🏁 Real Test #2 | Int. Sprint & Omnium Meeting in Dudenhofen, RLP (error-free) |
+| **8 Sep 2026** | Generation 1 | Field feedback: push notifications, calendar sync, heats (Keirin) & deadlines |
+| **30 Sep – 1 Oct 2026** | Generation 1 | Multi-event platform, central master data & UCI World Ranking Radar |
+| **5–19 Oct 2026** | Generation 1 | UI modernization, Meeting Cockpit & official brand identity |
+| **14–24 Nov 2026** | Generation 1 | Swiss Timing export, delegator management, security hardening & **Release v1.0.0** |
+| **28 Nov 2026** | Generation 2 (TCM) | Clean rebuild: QR onboarding desk, multi-class competitions & team entries |
+| **29 Nov 2026** | Generation 2 (TCM) | Direct UCI sync, 3-tier drag-and-drop seeding & live deadline countdown |
+| **30 Nov 2026** | Generation 2 (TCM) | End-to-end race day: export suite, alerts, **Parc Fermé bike check** & **start line control** |
+| **8 Dec 2026** | Generation 2 (TCM) | Live announcements (MOTD), **Jury & Penalties** (37-item catalog), **Results & Qualification** |
 
 ---
 
@@ -45,19 +44,18 @@ Dieses Projekt dokumentiert die gesamte Reise von den ersten Anfängen im Januar
 
 ### Zeitstrahl auf einen Blick
 
-```mermaid
-flowchart TD
-    G1["Generation 1: DM Bahn / Spurtlinie (Jan – Nov 2026)"]
-    G1 --> M1["Jan 2026: Projektstart & erster Prototyp (noch ohne Git)"]
-    M1 --> M2["Mai 2026: Umstieg auf Git, klares Fundament & neues Design"]
-    M2 --> M3["Jun 2026: Rollen, Audit-Protokoll, PDF-Druck & Datenschutz"]
-    M3 --> T1["22.–26. Jul 2026: Realtest #1 – DM Bahn in Büttgen (fehlerfrei)"]
-    T1 --> T2["28.–29. Aug 2026: Realtest #2 – Int. Meeting Dudenhofen (fehlerfrei)"]
-    T2 --> M4["Sep 2026: Praxis-Feedback – Push-Nachrichten, Kalender-Abo, Keirin & Fristen"]
-    M4 --> M5["Sep/Okt 2026: Multi-Veranstaltungen, Stammdaten, UCI-Radar & Markenauftritt"]
-    M5 --> M6["Nov 2026: Swiss-Timing-Export, Sicherheit & Release v1.0.0"]
-    M6 --> G2["Generation 2: Track Cycling Manager – TCM (ab Ende Nov 2026)"]
-    G2 --> M7["28.–29. Nov 2026: Neubau – QR-Onboarding, Mehrfachklassen & 3-Stufen-UCI-Setzung"]
-    M7 --> M8["30. Nov 2026: Kompletter Bahnablauf – Exporte, Radkontrolle (Parc Fermé) & Startlinie"]
-    M8 --> M9["8. Dez 2026: Live-Mitteilungen (MOTD), Jury & Strafen, Ergebnisse & Qualifikation"]
-```
+| Zeitraum | Phase | Meilenstein |
+| :--- | :--- | :--- |
+| **Jan 2026** | Generation 1 | Projektstart & erster Prototyp (noch ohne Git) |
+| **20. Mai 2026** | Generation 1 | Umstieg auf Git, klares Fundament & neues Design (*Daylight Precision*) |
+| **31. Mai – 16. Jun 2026** | Generation 1 | Rollen, Audit-Protokoll mit PDF-Druck & DSGVO-Datenschutz |
+| **22.–26. Jul 2026** | 🏁 Realtest #1 | Deutsche Meisterschaft Bahn in Büttgen, NRW (fehlerfrei) |
+| **28.–29. Aug 2026** | 🏁 Realtest #2 | Int. Meeting für Sprint & Omnium in Dudenhofen, RLP (fehlerfrei) |
+| **8. Sep 2026** | Generation 1 | Praxis-Feedback: Push-Nachrichten, Kalender-Abo, Vorläufe (Keirin) & Fristen |
+| **30. Sep – 1. Okt 2026** | Generation 1 | Multi-Veranstaltungs-Plattform, zentrale Stammdaten & UCI-Weltranglisten-Radar |
+| **5.–19. Okt 2026** | Generation 1 | Design-Modernisierung, Meeting-Cockpit & offizieller Markenauftritt |
+| **14.–24. Nov 2026** | Generation 1 | Swiss-Timing-Export, Betreuer-Verwaltung, Sicherheits-Härtung & **Release v1.0.0** |
+| **28. Nov 2026** | Generation 2 (TCM) | Neubau: QR-Onboarding-Schalter, Mehrfachklassen & Team-Meldungen |
+| **29. Nov 2026** | Generation 2 (TCM) | Direkter UCI-Abgleich, 3-Stufen-Setzung per Drag & Drop & Live-Countdown |
+| **30. Nov 2026** | Generation 2 (TCM) | Kompletter Renntag: Exporte, Warnungen, **Radkontrolle (Parc Fermé)** & **Startlinie** |
+| **8. Dez 2026** | Generation 2 (TCM) | Live-Mitteilungen (MOTD), **Jury & Strafen** (37-Punkte-Katalog), **Ergebnisse & Quali** |
