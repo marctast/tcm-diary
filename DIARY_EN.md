@@ -151,3 +151,22 @@ In a major feature sprint, TCM grew into an end-to-end race-day platform:
 ![Overview of Recorded Penalties](Screenshots/gen2/strafen-uebersicht.png)
 
 </details>
+
+### December 16, 2026 — Time Trial & Pursuit, Live Results & Jury Enhancements
+- **Time Trial & Pursuit:** Dedicated support for time trial and pursuit disciplines with live results, distance calculator, and accurate tie handling.
+- **Jury & Race Control:** Daily export for recorded penalties, clear card badges, automatic disqualification (Auto-DSQ), and official result locking.
+
+![Time Trial Results with Ties, Speed Calculation, and Official Result Lock](Screenshots/gen2/zeitfahren.png)
+
+### December 17, 2026 — UCI Sprint Tournament & Live Bracket Tree
+- **UCI Sprint Tournament:** Complete tournament logic for sprint competitions including an interactive live bracket tree and a clear round sidebar.
+- **Real-Time Control:** Directly integrated real-time bike and start control for individual tournament rounds.
+
+![UCI Sprint Live Bracket Tree with Round Overview and Best-of-3 Scoring](Screenshots/gen2/sprint-turnierbaum.png)
+
+<details>
+<summary>📸 Show more screenshots (1)</summary>
+
+![Sprint Heat Result in the Final with Deciding Round and Approval Status](Screenshots/gen2/sprint-lauf-ergebnis.png)
+
+</details>

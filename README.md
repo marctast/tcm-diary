@@ -30,6 +30,8 @@ This repository documents the evolution of the platform from its first prototype
 | **29 Nov 2026** | Generation 2 (TCM) | Direct UCI sync, 3-tier drag-and-drop seeding & live deadline countdown |
 | **30 Nov 2026** | Generation 2 (TCM) | End-to-end race day: export suite, alerts, **Parc Fermé bike check** & **start line control** |
 | **8 Dec 2026** | Generation 2 (TCM) | Live announcements (MOTD), **Jury & Penalties** (37-item catalog), **Results & Qualification** |
+| **16 Dec 2026** | Generation 2 (TCM) | Time Trial & Pursuit, live results, distance calculator, ties, daily penalty export & result lock |
+| **17 Dec 2026** | Generation 2 (TCM) | **UCI Sprint Tournament** with live bracket tree, round sidebar & real-time bike/start control |
 
 ---
 
@@ -59,3 +61,5 @@ Dieses Projekt dokumentiert die gesamte Reise von den ersten Anfängen im Januar
 | **29. Nov 2026** | Generation 2 (TCM) | Direkter UCI-Abgleich, 3-Stufen-Setzung per Drag & Drop & Live-Countdown |
 | **30. Nov 2026** | Generation 2 (TCM) | Kompletter Renntag: Exporte, Warnungen, **Radkontrolle (Parc Fermé)** & **Startlinie** |
 | **8. Dez 2026** | Generation 2 (TCM) | Live-Mitteilungen (MOTD), **Jury & Strafen** (37-Punkte-Katalog), **Ergebnisse & Quali** |
+| **16. Dez 2026** | Generation 2 (TCM) | Zeitfahren & Verfolgung, Live-Ergebnisse, Distanzrechner, Zeitgleichheit, Strafen-Export & Ergebnissperre |
+| **17. Dez 2026** | Generation 2 (TCM) | **UCI-Sprint-Turnier** mit Live-Turnierbaum, Runden-Seitenleiste & Echtzeit-Rad-/Startkontrolle |

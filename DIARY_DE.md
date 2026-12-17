@@ -151,3 +151,22 @@ Innerhalb eines großen Entwicklungsspurts wächst der TCM zu einer durchgängig
 ![Übersicht der erfassten Strafen](Screenshots/gen2/strafen-uebersicht.png)
 
 </details>
+
+### 16. Dezember 2026 — Zeitfahren & Verfolgung, Live-Ergebnisse & Jury-Erweiterungen
+- **Zeitfahren & Verfolgung:** Neue Unterstützung für Zeitfahr- und Verfolgungsdisziplinen mit Live-Ergebnissen, Distanzrechner und sauberer Behandlung von Zeitgleichheit.
+- **Jury & Rennleitung:** Tagesexport für erfasste Strafen, übersichtliche Karten-Badges, automatische Disqualifikation (Auto-DSQ) und Ergebnissperre für amtlich freigegebene Läufe.
+
+![Zeitfahren-Ergebnis mit Zeitgleichheit, Geschwindigkeitsberechnung und Ergebnissperre](Screenshots/gen2/zeitfahren.png)
+
+### 17. Dezember 2026 — UCI-Sprint-Turnier & Live-Turnierbaum
+- **UCI-Sprint-Turnier:** Vollständige Turnier-Logik für Sprint-Wettbewerbe inklusive interaktivem Live-Turnierbaum und übersichtlicher Runden-Seitenleiste.
+- **Echtzeit-Kontrolle:** Direkt angebundene Echtzeit-Rad- und Startkontrolle für die einzelnen Turnierrunden.
+
+![UCI-Sprint Live-Turnierbaum mit Runden-Übersicht und Best-of-3-Wertung](Screenshots/gen2/sprint-turnierbaum.png)
+
+<details>
+<summary>📸 Weitere Screenshots anzeigen (1)</summary>
+
+![Sprint-Laufergebnis im Finale mit Entscheidungsserie und Freigabe-Status](Screenshots/gen2/sprint-lauf-ergebnis.png)
+
+</details>
